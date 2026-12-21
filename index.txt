@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>West Coast Electrical & Renovations | Qualified Electrician</title>
+    <!-- Load Google Font: Sora -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Sora', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            yellow: '#FFC107',
+                            yellowHover: '#E5AB00',
+                            dark: '#0B1117',
+                            slate: '#131C26',
+                            surface: '#F8FAFC',
+                            border: '#E2E8F0'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans text-slate-900 bg-white antialiased selection:bg-brand-yellow selection:text-brand-dark">
+
+    <!-- Main Navigation Header (Transparent over Hero) -->
+    <header class="absolute top-0 left-0 right-0 z-50 bg-transparent">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-24">
+                <!-- Extracted Logo (Adjusted for dark transparent header) -->
+                <a href="#" class="flex items-center gap-2 focus:outline-none" aria-label="West Coast Electrical & Renovations Home">
+                    <svg class="h-12 sm:h-14 w-auto" viewBox="0 0 360 115" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Roofline -->
+                        <path d="M25 56 L142 18 L158 32 L182 10 L300 56 L262 50 L182 22 L158 44 L142 30 L62 50 Z" fill="#FFFFFF"/>
+                        <!-- Lightning Bolt through Roof -->
+                        <path d="M168 6 L136 42 L156 42 L144 68 L184 30 L161 30 Z" fill="#FFC107" stroke="#0B1117" stroke-width="2.5" stroke-linejoin="round"/>
+                        <!-- 4-Pane Window -->
+                        <g fill="#FFFFFF">
+                            <rect x="188" y="34" width="7" height="7" rx="0.5"/>
+                            <rect x="197" y="34" width="7" height="7" rx="0.5"/>
+                            <rect x="188" y="43" width="7" height="7" rx="0.5"/>
+                            <rect x="197" y="43" width="7" height="7" rx="0.5"/>
+                        </g>
+                        <!-- Brand Title: WEST COAST -->
+                        <text x="16" y="88" font-family="Sora, sans-serif" font-weight="800" font-size="38" letter-spacing="-0.5" fill="#FFFFFF">WEST</text>
+                        <text x="148" y="88" font-family="Sora, sans-serif" font-weight="800" font-size="38" letter-spacing="-0.5" fill="#FFC107">COAST</text>
+                        <!-- Subtitle -->
+                        <text x="18" y="108" font-family="Sora, sans-serif" font-weight="700" font-size="14.5" letter-spacing="1.6" fill="#E2E8F0">ELECTRICAL &amp; RENOVATIONS</text>
+                    </svg>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center gap-8">
+                    <a href="#services" class="text-sm font-semibold text-slate-200 hover:text-brand-yellow transition-colors">Services</a>
+                    <a href="#why-us" class="text-sm font-semibold text-slate-200 hover:text-brand-yellow transition-colors">Why Us</a>
+                    <a href="#process" class="text-sm font-semibold text-slate-200 hover:text-brand-yellow transition-colors">Process</a>
+                    <a href="#faq" class="text-sm font-semibold text-slate-200 hover:text-brand-yellow transition-colors">FAQs</a>
+                </nav>
+
+                <!-- Action Buttons -->
+                <div class="hidden sm:flex items-center gap-3">
+                    <a href="https://wa.me/27762191633?text=Hello%20West%20Coast%20Electrical%20%26%20Renovations%2C%20I%20would%20like%20to%20request%20a%20quote." 
+                       target="_blank" rel="noopener noreferrer"
+                       class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-lg bg-brand-yellow text-brand-dark font-bold text-sm hover:bg-brand-yellowHover transition-all shadow-sm">
+                        <svg class="w-4 h-4 fill-[#25D366]" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12 0 2.115.553 4.102 1.522 5.828l-1.522 5.561 5.691-1.493c1.668.909 3.583 1.425 5.622 1.425 6.627 0 12-5.373 12-12s-5.373-12-12-12zm0 21.84c-1.859 0-3.591-.536-5.06-1.46l-.363-.229-3.767.988 1.005-3.674-.237-.376c-.995-1.581-1.52-3.414-1.52-5.291 0-5.43 4.419-9.848 9.849-9.848 5.429 0 9.848 4.418 9.848 9.848 0 5.43-4.419 9.842-9.755 9.842z"/></svg>
+                        <span>WhatsApp Us</span>
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Toggle -->
+                <button id="mobile-menu-btn" type="button" class="lg:hidden p-2.5 rounded-lg text-white hover:bg-white/10 focus:outline-none" aria-label="Toggle menu">
+                    <span class="block w-6 h-0.5 bg-white mb-1.5"></span>
+                    <span class="block w-6 h-0.5 bg-white mb-1.5"></span>
+                    <span class="block w-6 h-0.5 bg-white"></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-brand-dark/95 backdrop-blur-md border-b border-white/10 px-4 pt-2 pb-6 space-y-3">
+            <a href="#services" class="mobile-link block py-2.5 text-base font-semibold text-white border-b border-white/10">Services</a>
+            <a href="#why-us" class="mobile-link block py-2.5 text-base font-semibold text-white border-b border-white/10">Why Us</a>
+            <a href="#process" class="mobile-link block py-2.5 text-base font-semibold text-white border-b border-white/10">Process</a>
+            <a href="#faq" class="mobile-link block py-2.5 text-base font-semibold text-white border-b border-white/10">FAQs</a>
+            <div class="pt-3 flex flex-col gap-3">
+                <a href="https://wa.me/27762191633?text=Hello%20West%20Coast%20Electrical%20%26%20Renovations%2C%20I%20would%20like%20to%20request%20a%20quote."
+                   target="_blank" rel="noopener noreferrer"
+                   class="w-full flex items-center justify-center gap-2 py-3 rounded-lg bg-brand-yellow text-brand-dark font-bold text-sm">
+                    <svg class="w-4 h-4 fill-[#25D366]" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12 0 2.115.553 4.102 1.522 5.828l-1.522 5.561 5.691-1.493c1.668.909 3.583 1.425 5.622 1.425 6.627 0 12-5.373 12-12s-5.373-12-12-12zm0 21.84c-1.859 0-3.591-.536-5.06-1.46l-.363-.229-3.767.988 1.005-3.674-.237-.376c-.995-1.581-1.52-3.414-1.52-5.291 0-5.43 4.419-9.848 9.849-9.848 5.429 0 9.848 4.418 9.848 9.848 0 5.43-4.419 9.842-9.755 9.842z"/></svg>
+                    <span>WhatsApp Us — 076 219 1633</span>
+                </a>
+                <a href="https://www.facebook.com/share/1DrySe4QWF/?mibextid=wwXIfr"
+                   target="_blank" rel="noopener noreferrer"
+                   class="w-full flex items-center justify-center gap-2 py-3 rounded-lg bg-white/10 text-white border border-white/20 font-semibold text-sm">
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                    <span>Follow Our Facebook</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative bg-brand-dark text-white overflow-hidden">
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,_rgba(255,193,7,0.38),_rgba(255,193,7,0.12)_35%,_transparent_70%)]"></div>
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_bottom_left,_rgba(255,193,7,0.18),_transparent_50%)]"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-36 pb-20 sm:pt-44 sm:pb-28 relative z-10">
+            <div class="max-w-2xl">
+                <p class="inline-block text-brand-yellow font-semibold text-xs sm:text-sm uppercase tracking-[0.2em] mb-4">
+                    Your Vision &bull; Our Expertise
+                </p>
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.1] mb-5">
+                    Built for the <span class="text-brand-yellow">West Coast.</span>
+                </h1>
+                <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-xl mb-9">
+                    From electrical installations and renovations to building projects and advanced security solutions, we deliver dependable workmanship tailored to your needs. Whether upgrading your home or developing a commercial space, our team is committed to quality, safety and results you can trust.
+                </p>
+
+                <div class="flex flex-col sm:flex-row gap-3">
+                    <a href="https://wa.me/27762191633?text=Hello%20West%20Coast%20Electrical%20%26%20Renovations%2C%20I%20would%20like%20to%20request%20a%20quote." 
+                       target="_blank" rel="noopener noreferrer"
+                       class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-brand-yellow text-brand-dark font-bold text-sm hover:bg-brand-yellowHover transition-all shadow-lg">
+                        <svg class="w-4 h-4 fill-[#25D366]" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12 0 2.115.553 4.102 1.522 5.828l-1.522 5.561 5.691-1.493c1.668.909 3.583 1.425 5.622 1.425 6.627 0 12-5.373 12-12s-5.373-12-12-12zm0 21.84c-1.859 0-3.591-.536-5.06-1.46l-.363-.229-3.767.988 1.005-3.674-.237-.376c-.995-1.581-1.52-3.414-1.52-5.291 0-5.43 4.419-9.848 9.849-9.848 5.429 0 9.848 4.418 9.848 9.848 0 5.43-4.419 9.842-9.755 9.842z"/></svg>
+                        <span>WhatsApp Us</span>
+                    </a>
+                    <a href="tel:0762191633" 
+                       class="inline-flex items-center justify-center px-5 py-3 rounded-xl bg-white/10 text-white border border-white/20 font-semibold text-sm hover:bg-white/15 transition-all">
+                        076 219 1633
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Banner -->
+    <div class="bg-brand-yellow text-brand-dark py-4">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-wrap justify-between items-center gap-4 text-xs sm:text-sm font-extrabold uppercase tracking-wider">
+                <span>Qualified Electrician</span>
+                <span class="hidden sm:inline opacity-40">&bull;</span>
+                <span>Quality Work</span>
+                <span class="hidden sm:inline opacity-40">&bull;</span>
+                <span>Reliable Service</span>
+                <span class="hidden sm:inline opacity-40">&bull;</span>
+                <span>Residential &amp; Commercial</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Services Section -->
+    <section id="services" class="py-16 sm:py-24 bg-brand-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-xl mb-12">
+                <p class="text-xs font-bold uppercase tracking-[0.2em] text-amber-600 mb-2">Services</p>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-dark tracking-tight">
+                    What we do.
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Service 01 -->
+                <div class="bg-brand-dark p-7 rounded-2xl border-2 border-brand-yellow hover:bg-brand-slate transition-all">
+                    <span class="text-xs font-extrabold text-brand-yellow tracking-widest">01</span>
+                    <h3 class="text-xl font-bold text-white mt-2 mb-2">Electrical Services</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        Installations, fault finding, DB board upgrades, lighting, and rewiring.
+                    </p>
+                </div>
+
+                <!-- Service 02 -->
+                <div class="bg-brand-dark p-7 rounded-2xl border-2 border-brand-yellow hover:bg-brand-slate transition-all">
+                    <span class="text-xs font-extrabold text-brand-yellow tracking-widest">02</span>
+                    <h3 class="text-xl font-bold text-white mt-2 mb-2">Renovations</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        Kitchen, bathroom, home, and office refurbishments with clean finishes.
+                    </p>
+                </div>
+
+                <!-- Service 03 -->
+                <div class="bg-brand-dark p-7 rounded-2xl border-2 border-brand-yellow hover:bg-brand-slate transition-all">
+                    <span class="text-xs font-extrabold text-brand-yellow tracking-widest">03</span>
+                    <h3 class="text-xl font-bold text-white mt-2 mb-2">Building &amp; Construction</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        Extensions, alterations, brickwork, boundary walls, and paving.
+                    </p>
+                </div>
+
+                <!-- Service 04 -->
+                <div class="bg-brand-dark p-7 rounded-2xl border-2 border-brand-yellow hover:bg-brand-slate transition-all">
+                    <span class="text-xs font-extrabold text-brand-yellow tracking-widest">04</span>
+                    <h3 class="text-xl font-bold text-white mt-2 mb-2">Gate &amp; Garage Motors</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        New motor installations, repairs, battery backups, and safety beams.
+                    </p>
+                </div>
+
+                <!-- Service 05 -->
+                <div class="bg-brand-dark p-7 rounded-2xl border-2 border-brand-yellow hover:bg-brand-slate transition-all">
+                    <span class="text-xs font-extrabold text-brand-yellow tracking-widest">05</span>
+                    <h3 class="text-xl font-bold text-white mt-2 mb-2">Security Cameras</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        CCTV systems with night vision, neat cabling, and mobile viewing.
+                    </p>
+                </div>
+
+                <!-- Service 06 -->
+                <div class="bg-brand-dark p-7 rounded-2xl border-2 border-brand-yellow hover:bg-brand-slate transition-all">
+                    <span class="text-xs font-extrabold text-brand-yellow tracking-widest">06</span>
+                    <h3 class="text-xl font-bold text-white mt-2 mb-2">Alarms &amp; Electric Fencing</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        Alarm systems, perimeter electric fencing, and fast repairs.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Work / Gallery Section (10 Image Slots) -->
+    <section id="gallery" class="py-16 sm:py-24 bg-brand-dark text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-xl mb-12">
+                <p class="text-xs font-bold uppercase tracking-[0.2em] text-brand-yellow mb-2">Our Work</p>
+                <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">
+                    Recent projects.
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+                <!-- Slot 1 -->
+                <div class="aspect-square rounded-2xl border-2 border-brand-yellow/60 bg-brand-slate overflow-hidden">
+                    <img src="https://placehold.co/600x600/131C26/FFC107?text=Project+1" alt="Project 1" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" onerror="this.src='https://placehold.co/600x600/131C26/FFC107?text=Project+1'">
+                </div>
+                <!-- Slot 2 -->
+                <div class="aspect-square rounded-2xl border-2 border-brand-yellow/60 bg-brand-slate overflow-hidden">
+                    <img src="https://placehold.co/600x600/131C26/FFC107?text=Project+2" alt="Project 2" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" onerror="this.src='https://placehold.co/600x600/131C26/FFC107?text=Project+2'">
+                </div>
+                <!-- Slot 3 -->
+                <div class="aspect-square rounded-2xl border-2 border-brand-yellow/60 bg-brand-slate overflow-hidden">
+                    <img src="https://placehold.co/600x600/131C26/FFC107?text=Project+3" alt="Project 3" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" onerror="this.src='https://placehold.co/600x600/131C26/FFC107?text=Project+3'">
+                </div>
+                <!-- Slot 4 -->
+                <div class="aspect-square rounded-2xl border-2 border-brand-yellow/60 bg-brand-slate overflow-hidden">
+                    <img src="https://placehold.co/600x600/131C26/FFC107?text=Project+4" alt="Project 4" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" onerror="this.src='https://placehold.co/600x600/131C26/FFC107?text=Project+4'">
+                </div>
+                <!-- Slot 5 -->
+                <div class="aspect-square rounded-2xl border-2 border-brand-yellow/60 bg-brand-slate overflow-hidden">
+                    <img src="https://placehold.co/600x600/131C26/FFC107?text=Project+5" alt="Project 5" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" onerror="this.src='https://placehold.co/600x600/131C26/FFC107?text=Project+5'">
+                </div>
+                <!-- Slot 6 -->
+                <div class="aspect-square rounded-2xl border-2 border-brand-yellow/60 bg-brand-slate overflow-hidden">
+                    <img src="https://placehold.co/600x600/131C26/FFC107?text=Project+6" alt="Project 6" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" onerror="this.src='https://placehold.co/600x600/131C26/FFC107?text=Project+6'">
+                </div>
+                <!-- Slot 7 -->
+                <div class="aspect-square rounded-2xl border-2 border-brand-yellow/60 bg-brand-slate overflow-hidden">
+                    <img src="https://placehold.co/600x600/131C26/FFC107?text=Project+7" alt="Project 7" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" onerror="this.src='https://placehold.co/600x600/131C26/FFC107?text=Project+7'">
+                </div>
+                <!-- Slot 8 -->
+                <div class="aspect-square rounded-2xl border-2 border-brand-yellow/60 bg-brand-slate overflow-hidden">
+                    <img src="https://placehold.co/600x600/131C26/FFC107?text=Project+8" alt="Project 8" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" onerror="this.src='https://placehold.co/600x600/131C26/FFC107?text=Project+8'">
+                </div>
+                <!-- Slot 9 -->
+                <div class="aspect-square rounded-2xl border-2 border-brand-yellow/60 bg-brand-slate overflow-hidden">
+                    <img src="https://placehold.co/600x600/131C26/FFC107?text=Project+9" alt="Project 9" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" onerror="this.src='https://placehold.co/600x600/131C26/FFC107?text=Project+9'">
+                </div>
+                <!-- Slot 10 -->
+                <div class="aspect-square rounded-2xl border-2 border-brand-yellow/60 bg-brand-slate overflow-hidden">
+                    <img src="https://placehold.co/600x600/131C26/FFC107?text=Project+10" alt="Project 10" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" onerror="this.src='https://placehold.co/600x600/131C26/FFC107?text=Project+10'">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section id="why-us" class="py-16 sm:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                <div class="lg:col-span-5">
+                    <p class="text-xs font-bold uppercase tracking-[0.2em] text-amber-600 mb-2">Why Choose Us</p>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-dark tracking-tight mb-5">
+                        One trusted team.
+                    </h2>
+                    <p class="text-slate-600 text-base leading-relaxed mb-7">
+                        Electrical, building, and security solutions handled together under one roof.
+                    </p>
+                    <a href="https://www.facebook.com/share/1DrySe4QWF/?mibextid=wwXIfr" 
+                       target="_blank" rel="noopener noreferrer"
+                       class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl bg-brand-dark text-white font-semibold text-sm hover:bg-brand-slate transition-all">
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                        <span>Follow Our Facebook</span>
+                    </a>
+                </div>
+
+                <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-5">
+                    <div class="p-6 rounded-2xl bg-brand-surface border border-slate-200">
+                        <h3 class="text-lg font-bold text-brand-dark mb-1.5">Qualified Electrician</h3>
+                        <p class="text-slate-600 text-sm">Safe, compliant electrical work done right.</p>
+                    </div>
+                    <div class="p-6 rounded-2xl bg-brand-surface border border-slate-200">
+                        <h3 class="text-lg font-bold text-brand-dark mb-1.5">Quality Work</h3>
+                        <p class="text-slate-600 text-sm">Clean sites and durable finishes on every job.</p>
+                    </div>
+                    <div class="p-6 rounded-2xl bg-brand-surface border border-slate-200">
+                        <h3 class="text-lg font-bold text-brand-dark mb-1.5">Reliable Service</h3>
+                        <p class="text-slate-600 text-sm">Honest timelines and clear communication.</p>
+                    </div>
+                    <div class="p-6 rounded-2xl bg-brand-surface border border-slate-200">
+                        <h3 class="text-lg font-bold text-brand-dark mb-1.5">Built for the Coast</h3>
+                        <p class="text-slate-600 text-sm">Weather-resilient setups for local conditions.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Process Section -->
+    <section id="process" class="py-16 sm:py-24 bg-brand-dark text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-xl mb-12">
+                <p class="text-xs font-bold uppercase tracking-[0.2em] text-brand-yellow mb-2">Our Process</p>
+                <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">
+                    How we work.
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="border-t-2 border-brand-yellow pt-5">
+                    <span class="text-brand-yellow font-extrabold text-xs tracking-widest">01</span>
+                    <h3 class="text-lg font-bold mt-2 mb-1.5">Get in Touch</h3>
+                    <p class="text-slate-400 text-sm">WhatsApp or call 076 219 1633.</p>
+                </div>
+
+                <div class="border-t-2 border-white/20 pt-5 hover:border-brand-yellow transition-colors">
+                    <span class="text-brand-yellow font-extrabold text-xs tracking-widest">02</span>
+                    <h3 class="text-lg font-bold mt-2 mb-1.5">Site Visit</h3>
+                    <p class="text-slate-400 text-sm">We assess your property and needs.</p>
+                </div>
+
+                <div class="border-t-2 border-white/20 pt-5 hover:border-brand-yellow transition-colors">
+                    <span class="text-brand-yellow font-extrabold text-xs tracking-widest">03</span>
+                    <h3 class="text-lg font-bold mt-2 mb-1.5">Clear Quote</h3>
+                    <p class="text-slate-400 text-sm">Straightforward pricing and timeline.</p>
+                </div>
+
+                <div class="border-t-2 border-white/20 pt-5 hover:border-brand-yellow transition-colors">
+                    <span class="text-brand-yellow font-extrabold text-xs tracking-widest">04</span>
+                    <h3 class="text-lg font-bold mt-2 mb-1.5">Completion</h3>
+                    <p class="text-slate-400 text-sm">Clean, tested, quality handover.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQs Section -->
+    <section id="faq" class="py-16 sm:py-24 bg-brand-surface">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <p class="text-xs font-bold uppercase tracking-[0.2em] text-amber-600 mb-2">FAQs</p>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-dark tracking-tight">
+                    Common questions.
+                </h2>
+            </div>
+
+            <div class="space-y-3">
+                <!-- FAQ Item 1 -->
+                <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden">
+                    <button type="button" class="faq-toggle w-full px-6 py-4 text-left flex justify-between items-center font-bold text-brand-dark text-sm sm:text-base focus:outline-none">
+                        <span>Do you do residential and commercial work?</span>
+                        <span class="faq-symbol text-xl font-normal text-amber-600 ml-4">+</span>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-4 text-slate-600 text-sm border-t border-slate-100 pt-3">
+                        Yes, we handle both residential homes and commercial properties.
+                    </div>
+                </div>
+
+                <!-- FAQ Item 2 -->
+                <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden">
+                    <button type="button" class="faq-toggle w-full px-6 py-4 text-left flex justify-between items-center font-bold text-brand-dark text-sm sm:text-base focus:outline-none">
+                        <span>How do I get a quote?</span>
+                        <span class="faq-symbol text-xl font-normal text-amber-600 ml-4">+</span>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-4 text-slate-600 text-sm border-t border-slate-100 pt-3">
+                        Message us on WhatsApp or call 076 219 1633 to book a site visit.
+                    </div>
+                </div>
+
+                <!-- FAQ Item 3 -->
+                <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden">
+                    <button type="button" class="faq-toggle w-full px-6 py-4 text-left flex justify-between items-center font-bold text-brand-dark text-sm sm:text-base focus:outline-none">
+                        <span>Do you repair existing gate motors and alarms?</span>
+                        <span class="faq-symbol text-xl font-normal text-amber-600 ml-4">+</span>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-4 text-slate-600 text-sm border-t border-slate-100 pt-3">
+                        Yes, we install, service, and repair gate motors, CCTV, alarms, and electric fences.
+                    </div>
+                </div>
+
+                <!-- FAQ Item 4 -->
+                <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden">
+                    <button type="button" class="faq-toggle w-full px-6 py-4 text-left flex justify-between items-center font-bold text-brand-dark text-sm sm:text-base focus:outline-none">
+                        <span>Are you a qualified electrician?</span>
+                        <span class="faq-symbol text-xl font-normal text-amber-600 ml-4">+</span>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-4 text-slate-600 text-sm border-t border-slate-100 pt-3">
+                        Yes, all electrical work is completed safely and neatly by a qualified electrician.
+                    </div>
+                </div>
+
+                <!-- FAQ Item 5 -->
+                <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden">
+                    <button type="button" class="faq-toggle w-full px-6 py-4 text-left flex justify-between items-center font-bold text-brand-dark text-sm sm:text-base focus:outline-none">
+                        <span>What areas do you serve?</span>
+                        <span class="faq-symbol text-xl font-normal text-amber-600 ml-4">+</span>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-4 text-slate-600 text-sm border-t border-slate-100 pt-3">
+                        We serve residential and commercial clients across the West Coast region.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bottom Call to Action Banner -->
+    <section class="bg-brand-yellow py-14 sm:py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row justify-between items-start lg:items-center gap-6">
+            <div>
+                <h2 class="text-3xl font-extrabold text-brand-dark tracking-tight mb-2">
+                    Ready to start?
+                </h2>
+                <p class="text-brand-dark/80 font-medium text-sm sm:text-base">
+                    Contact us today for quality work and reliable service.
+                </p>
+            </div>
+            <div class="flex flex-col sm:flex-row gap-3 w-full lg:w-auto">
+                <a href="https://wa.me/27762191633?text=Hello%20West%20Coast%20Electrical%20%26%20Renovations%2C%20I%20would%20like%20to%20request%20a%20quote."
+                   target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-xl bg-brand-dark text-white font-bold text-sm hover:bg-brand-slate transition-all">
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12 0 2.115.553 4.102 1.522 5.828l-1.522 5.561 5.691-1.493c1.668.909 3.583 1.425 5.622 1.425 6.627 0 12-5.373 12-12s-5.373-12-12-12zm0 21.84c-1.859 0-3.591-.536-5.06-1.46l-.363-.229-3.767.988 1.005-3.674-.237-.376c-.995-1.581-1.52-3.414-1.52-5.291 0-5.43 4.419-9.848 9.849-9.848 5.429 0 9.848 4.418 9.848 9.848 0 5.43-4.419 9.842-9.755 9.842z"/></svg>
+                    <span>WhatsApp Us</span>
+                </a>
+                <a href="https://www.facebook.com/share/1DrySe4QWF/?mibextid=wwXIfr"
+                   target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-xl bg-white text-brand-dark font-bold text-sm hover:bg-slate-100 transition-all">
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                    <span>Follow Facebook</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-brand-dark text-slate-400 pt-16 pb-10 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-white/10">
+                <!-- Brand Column -->
+                <div>
+                    <div class="text-white font-extrabold text-xl tracking-tight">
+                        WEST <span class="text-brand-yellow">COAST</span>
+                    </div>
+                    <div class="text-xs font-semibold tracking-[0.18em] text-slate-300 uppercase mt-1 mb-4">
+                        Electrical &amp; Renovations
+                    </div>
+                    <p class="text-sm leading-relaxed text-slate-400">
+                        Qualified electrical, renovations, building, and security solutions for residential and commercial properties.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4">Quick Links</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#services" class="hover:text-brand-yellow transition-colors">Services</a></li>
+                        <li><a href="#gallery" class="hover:text-brand-yellow transition-colors">Our Work</a></li>
+                        <li><a href="#why-us" class="hover:text-brand-yellow transition-colors">Why Choose Us</a></li>
+                        <li><a href="#process" class="hover:text-brand-yellow transition-colors">Our Process</a></li>
+                        <li><a href="#faq" class="hover:text-brand-yellow transition-colors">FAQs</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services Summary -->
+                <div>
+                    <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4">Services</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li>Electrical Services</li>
+                        <li>Renovations &amp; Building</li>
+                        <li>Gate &amp; Garage Motors</li>
+                        <li>Security Cameras (CCTV)</li>
+                        <li>Alarms &amp; Electric Fencing</li>
+                    </ul>
+                </div>
+
+                <!-- Contact & Social -->
+                <div>
+                    <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4">Get in Touch</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li>
+                            <a href="tel:0762191633" class="text-white font-bold hover:text-brand-yellow transition-colors">
+                                076 219 1633
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://wa.me/27762191633?text=Hello%20West%20Coast%20Electrical%20%26%20Renovations%2C%20I%20would%20like%20to%20request%20a%20quote." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 hover:text-brand-yellow transition-colors">
+                                <svg class="w-4 h-4 fill-[#25D366]" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12 0 2.115.553 4.102 1.522 5.828l-1.522 5.561 5.691-1.493c1.668.909 3.583 1.425 5.622 1.425 6.627 0 12-5.373 12-12s-5.373-12-12-12zm0 21.84c-1.859 0-3.591-.536-5.06-1.46l-.363-.229-3.767.988 1.005-3.674-.237-.376c-.995-1.581-1.52-3.414-1.52-5.291 0-5.43 4.419-9.848 9.849-9.848 5.429 0 9.848 4.418 9.848 9.848 0 5.43-4.419 9.842-9.755 9.842z"/></svg>
+                                <span>WhatsApp Us</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.facebook.com/share/1DrySe4QWF/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 hover:text-brand-yellow transition-colors">
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                                <span>Follow Facebook</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Bottom Copyright Bar -->
+            <div class="pt-6 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs text-slate-500">
+                <p>&copy; <span id="current-year"></span> West Coast Electrical &amp; Renovations. All rights reserved.</p>
+                <p class="uppercase tracking-wider">Quality Work &bull; Reliable Service</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Scripts -->
+    <script>
+        // Set current year in footer
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // FAQ accordion toggle
+        const faqButtons = document.querySelectorAll('.faq-toggle');
+        faqButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                const content = button.nextElementSibling;
+                const symbol = button.querySelector('.faq-symbol');
+                const isOpen = !content.classList.contains('hidden');
+
+                // Close all other FAQs for clean UI
+                document.querySelectorAll('.faq-content').forEach(el => el.classList.add('hidden'));
+                document.querySelectorAll('.faq-symbol').forEach(sym => sym.textContent = '+');
+
+                if (!isOpen) {
+                    content.classList.remove('hidden');
+                    symbol.textContent = '−';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
